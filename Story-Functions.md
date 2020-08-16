@@ -26,6 +26,9 @@ Gets the person's hp as a percent (from 0 to 100).
 Sets whether or not the person has a focus pool.
 ### setCanTension(personid,boolean)
 Sets whether or not the person has a tension pool.
+## Barks
+### setBarkFile(personid,filename)
+Set the person's bark file to filename, file will be under the current story's directory, and have it's file extension read as '.yarn'.
 # Party Management
 ## Players
 ### getPlayerID(slot)
