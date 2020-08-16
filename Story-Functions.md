@@ -34,6 +34,6 @@ Saves a person (from it's personid) to a file (file will be under the current st
 
 Said file will NOT be human readable and editable. This is much faster than the corresponding JSON function.
 ## loadPersonCopyBIN(filename)
-Loads a copy of a person (with a new personid) from a file (file will be under the current story's directory, and have it's file extension read as .json). Then returns the new person's id.
+Loads a copy of a person (with a new personid) from a file (file will be under the current story's directory, and have it's file extension read as .wper). Then returns the new person's id.
 
 This is much faster than the corresponding JSON function.
