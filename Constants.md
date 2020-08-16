@@ -1,4 +1,5 @@
 # Stats
+Stats range from 1 to 100 (and can be further boosted to 200 with buffs and items).
 |Stat|Constant|
 |---|---|
 |Strength|0|
@@ -11,6 +12,7 @@
 |Will|7|
 |Endurance|8|
 # Skills
+Skills range from 1 to 100 (and are boosted by their corresponding stat, up to 200).
 |Skill|Base Stat|Constant|
 |---|---|---|
 |Heavy Melee|Strength|0
