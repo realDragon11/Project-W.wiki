@@ -6,3 +6,9 @@ Adds the given person's stat by the amount.
 Returns the personid of the player in the playergroup slot.
 ## getPlayerSize()
 Returns how many player characters there are in the party.
+## addPlayer(personid)
+Add a person to the player group.
+## addFoe(personid)
+Add a person to the foe group.
+## clearFoes()
+Clear the foe group.
