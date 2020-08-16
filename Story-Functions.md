@@ -12,6 +12,8 @@ Removes the given ability from a person.
 Heals percent/100.0% hp to the person.
 ## getStat(personid,statconstant)
 Gets the person's base stat.
+## getHp(personid)
+Gets the person's hp as a percent (from 0 to 100).
 # Party Management
 ## getPlayerID(slot)
 Returns the personid of the player in the playergroup slot.
