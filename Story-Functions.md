@@ -37,3 +37,8 @@ Said file will NOT be human readable and editable. This is much faster than the 
 Loads a copy of a person (with a new personid) from a file (file will be under the current story's directory, and have it's file extension read as .wper). Then returns the new person's id.
 
 This is much faster than the corresponding JSON function.
+## addAbility(personid,abilityid)
+Add the given ability to a person.
+WARNING: Can add duplicates.
+## removeAbility(personid,abilityid)
+Removes the given ability from a person.
