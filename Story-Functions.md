@@ -43,3 +43,5 @@ WARNING: Can add duplicates.
 Removes the given ability from a person.
 ## heal(personid,percent)
 Heals percent/100.0% hp to the person.
+## getStat(personid,statconstant)
+Gets the person's base stat.
