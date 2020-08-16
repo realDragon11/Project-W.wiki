@@ -1,22 +1,18 @@
 # Stats
-Strength = 0
-
-Dexterity = 1
-
-Luck = 2
-
-Speed = 3
-
-Charisma = 4
-
-Agility = 5
-
-Intelligence = 6
-
-Will = 7
-
-Endurance = 8
+|Stat|Constant|
+|---|---|
+|Strength|0|
+|Dexterity|1|
+|Luck|2|
+|Speed|3|
+|Charisma|4|
+|Agility|5|
+|Intelligence|6|
+|Will|7|
+|Endurance|8|
 # Skills
+|Stat|Constant|
+|---|---|
 #macro skillHEAVYMELEE 0
 #macro skillLIGHTMELEE 1
 #macro skillPACKMULE 2
