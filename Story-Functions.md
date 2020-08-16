@@ -1,7 +1,18 @@
+# Person Alteration
 ## setStat(personid,statconstant,amount)
 Set the given person's stat to an amount.
 ## modStat(personid,statconstant,amount)
 Adds the given person's stat by the amount.
+## addAbility(personid,abilityid)
+Add the given ability to a person.
+WARNING: Can add duplicates.
+## removeAbility(personid,abilityid)
+Removes the given ability from a person.
+## heal(personid,percent)
+Heals percent/100.0% hp to the person.
+## getStat(personid,statconstant)
+Gets the person's base stat.
+# Party Management
 ## getPlayerID(slot)
 Returns the personid of the player in the playergroup slot.
 ## getPlayerSize()
@@ -12,8 +23,10 @@ Add a person to the player group.
 Add a person to the foe group.
 ## clearFoes()
 Clear the foe group.
+# Combat
 ## doCombat()
 Start a combat. Setup with other functions- this function should be called after setup to start it.
+# Person Making
 ## makePerson(string type)
 | type |
 | --- |
@@ -36,12 +49,3 @@ Said file will NOT be human readable and editable. This is much faster than the 
 Loads a copy of a person (with a new personid) from a file (file will be under the current story's directory, and have it's file extension read as .wper). Then returns the new person's id.
 
 This is much faster than the corresponding JSON function.
-## addAbility(personid,abilityid)
-Add the given ability to a person.
-WARNING: Can add duplicates.
-## removeAbility(personid,abilityid)
-Removes the given ability from a person.
-## heal(personid,percent)
-Heals percent/100.0% hp to the person.
-## getStat(personid,statconstant)
-Gets the person's base stat.
