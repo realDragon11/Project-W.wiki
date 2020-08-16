@@ -1,39 +1,49 @@
 # Person Alteration
-## setStat(personid,[statconstant](https://github.com/realDragon11/Project-W/wiki/Constants#stats),amount)
+## Stats and Skills
+### getStat(personid,[statconstant](https://github.com/realDragon11/Project-W/wiki/Constants#stats))
+Gets the person's base stat.
+### setStat(personid,[statconstant](https://github.com/realDragon11/Project-W/wiki/Constants#stats),amount)
 Set the given person's stat to an amount.
-## modStat(personid,[statconstant](https://github.com/realDragon11/Project-W/wiki/Constants#stats),amount)
+### modStat(personid,[statconstant](https://github.com/realDragon11/Project-W/wiki/Constants#stats),amount)
 Adds the given person's stat by the amount.
-## addAbility(personid,abilityid)
+### getSkill(personid,[skillconstant](https://github.com/realDragon11/Project-W/wiki/Constants#skills))
+Gets the person's base skill.
+### setSkill(personid,[skillconstant](https://github.com/realDragon11/Project-W/wiki/Constants#skills),amount)
+Sets the person's base skill.
+## Abilities
+### addAbility(personid,abilityid)
 Add the given ability to a person.
 WARNING: Can add duplicates.
-## removeAbility(personid,abilityid)
+### removeAbility(personid,abilityid)
 Removes the given ability from a person.
-## heal(personid,percent)
+## Attributes
+### heal(personid,percent)
 Heals percent/100.0% hp to the person.
-## getStat(personid,[statconstant](https://github.com/realDragon11/Project-W/wiki/Constants#stats))
-Gets the person's base stat.
-## getHp(personid)
+### getHp(personid)
 Gets the person's hp as a percent (from 0 to 100).
-## getSkill(personid,[skillconstant](https://github.com/realDragon11/Project-W/wiki/Constants#skills))
-Gets the person's base skill.
-## setSkill(personid,[skillconstant](https://github.com/realDragon11/Project-W/wiki/Constants#skills),amount)
-Sets the person's base skill.
+## Gimmicks
+### setCanFocus(personid,boolean)
+Sets whether or not the person has a focus pool.
+### setCanTension(personid,boolean)
+Sets whether or not the person has a tension pool.
 # Party Management
-## getPlayerID(slot)
+## Players
+### getPlayerID(slot)
 Returns the personid of the player in the playergroup slot.
-## getPlayerSize()
+### getPlayerSize()
 Returns how many player characters there are in the party.
-## addPlayer(personid)
+### addPlayer(personid)
 Add a person to the player group.
-## addFoe(personid)
+## Foes
+### addFoe(personid)
 Add a person to the foe group.
-## clearFoes()
+### clearFoes()
 Clear the foe group.
 # Combat
-## doCombat()
+### doCombat()
 Start a combat. Setup with other functions- this function should be called after setup to start it.
 # Person Making
-## makePerson(string type)
+### makePerson(string type)
 | type |
 | --- |
 |sheriff|
@@ -41,17 +51,17 @@ Start a combat. Setup with other functions- this function should be called after
 |railer|
 |nativebow|
 |nativerifle|
-## savePersonJSON(personid,filename)
+### savePersonJSON(personid,filename)
 Saves a person (from it's personid) to a file (file will be under the current story's directory, and have it's file extension set as .json).
 
 Said file will be human readable and editable.
-## loadPersonCopyJSON(filename)
+### loadPersonCopyJSON(filename)
 Loads a copy of a person (with a new personid) from a file (file will be under the current story's directory, and have it's file extension read as .json). Then returns the new person's id.
-## savePersonBIN(personid,filename)
+### savePersonBIN(personid,filename)
 Saves a person (from it's personid) to a file (file will be under the current story's directory, and have it's file extension set as .wper).
 
 Said file will NOT be human readable and editable. This is much faster than the corresponding JSON function.
-## loadPersonCopyBIN(filename)
+### loadPersonCopyBIN(filename)
 Loads a copy of a person (with a new personid) from a file (file will be under the current story's directory, and have it's file extension read as .wper). Then returns the new person's id.
 
 This is much faster than the corresponding JSON function.
