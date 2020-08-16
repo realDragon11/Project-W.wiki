@@ -1,3 +1,9 @@
+# Essential Functions
+## Loading
+### loadYarnFile(filename)
+Loads a yarn file. The file will be under the current story's directory, and have it's file extension read as '.yarn'.
+
+NOTE: YOU MUST LOAD YARN FILES WITH THIS FUNCTION BEFORE ENTERING THEM. The only exceptions are PreLoad.yarn and StoryStart.yarn, which are loaded for you.
 # Person Alteration
 ## Stats and Skills
 ### getStat(personid,[statconstant](https://github.com/realDragon11/Project-W/wiki/Constants#stats))
