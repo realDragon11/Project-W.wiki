@@ -16,6 +16,8 @@ Gets the person's base stat.
 Gets the person's hp as a percent (from 0 to 100).
 ## getSkill(personid,[skillconstant](https://github.com/realDragon11/Project-W/wiki/Constants#skills))
 Gets the person's base skill.
+## setSkill(personid,[skillconstant](https://github.com/realDragon11/Project-W/wiki/Constants#skills),amount)
+Sets the person's base skill.
 # Party Management
 ## getPlayerID(slot)
 Returns the personid of the player in the playergroup slot.
