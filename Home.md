@@ -2,6 +2,10 @@
 
 Project-W utilizes [chatterbox](https://github.com/JujuAdams/chatterbox) to provide rich story experiences. From .yarn files, you should be able to set up and enact stories using the Project-W engine.
 
+## Where to start?
+
+Head over to (Getting Started)[https://github.com/realDragon11/Project-W/wiki/Getting-Started] and setup your project.
+
 ### Technologies Used:
 [GameMaker Studio: 2](https://www.yoyogames.com/gamemaker) - Game Engine
 
