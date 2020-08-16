@@ -41,16 +41,18 @@
 |Dual-Wielding|No Stat|25
 |Lockpicking|Dexterity|26
 # Abilities
-|ABILITYID_BASICATTACK 0
-|ABILITYID_CANTGO 1
-|ABILITYID_FANHAMMER 2
-|ABILITYID_STEADY 3
-|ABILITYID_BREATHE 4
-|ABILITYID_OVERTIME 5
-|ABILITYID_RETRIBUTION 6
-|ABILITYID_STITCH 7
-|ABILITYID_BACKSWING 8
-|ABILITYID_STANDTALL 9
-|ABILITYID_PINNINGSHOT 10
-|ABILITYID_EAGLEEYE 11
-|ABILITYID_BRACE 12
+|Ability|Description|ID|
+|---|---|---|
+|"Attack"|Basic Attack|0
+|Can't Go|Used internally in between turns.|1
+|"Fan the Hammer|Shoot up to 6 times.|2
+|"Steady"|Recover extra stabilization.|3
+|"Breathe"|Recover extra stamina.|4
+|"Overtime"|Target gains a bonus action.|5
+|"Retribution"|Consumes tension for 3x basic attack damage|6
+|Stitch|Fake healing.|7
+|"Backswing"|Basic press attack.|8
+|"Stand Tall|Converts tension to fake hp.|9
+|"Pinning Shot"|Deals a little damage and disables opponent.|10
+|"Eagle Eye"|Gain focus.|11
+|"Brace"|Protects from damage and stabilization penalties.|12
