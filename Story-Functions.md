@@ -12,3 +12,5 @@ Add a person to the player group.
 Add a person to the foe group.
 ## clearFoes()
 Clear the foe group.
+## doCombat()
+Start a combat. Setup with other functions- this function should be called after setup to start it.
