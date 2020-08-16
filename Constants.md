@@ -11,46 +11,46 @@
 |Will|7|
 |Endurance|8|
 # Skills
-|Stat|Constant|
-|---|---|
-#macro skillHEAVYMELEE 0
-#macro skillLIGHTMELEE 1
-#macro skillPACKMULE 2
-#macro skillPISTOLS 3
-#macro skillRIFLES 4
-#macro skillBOWS 5
-#macro skillPICKPOCKETING 6
-#macro skillEXPLOSIVES 7
-#macro skillPROSPECTING 8
-#macro skillATHLETICS 9
-#macro skillNOARMOR 10
-#macro skillSHOPPING 11
-#macro skillSMOOTHTALK 12
-#macro skillHORSERIDING 13
-#macro skillLIGHTARMOR 14
-#macro skillSTEALTH 15
-#macro skillACROBATICS 16
-#macro skillTINKERING 17
-#macro skillMEDICAL 18
-#macro skillAWARENESS 19
-#macro skillSPELLRESIST 20
-#macro skillGRIT 21
-#macro skillHEAVYARMOR 22
-#macro skillSINGLEHANDING 23
-#macro skillTWOHANDING 24
-#macro skillDUALWIELD 25
-#macro skillLOCKPICKING 26
+|Skill|Base Stat|Constant|
+|---|---|---|
+|Heavy Melee|Strength|0
+|Light Melee|Strength|1
+|Pack Mule|Strength|2
+|Pistols|Dexterity|3
+|skillRIFLES|Dexterity|4
+|skillBOWS|Dexterity|5
+|skillPICKPOCKETING|Dexterity|6
+|skillEXPLOSIVES|Luck|7
+|skillPROSPECTING|Luck|8
+|Athletics|Speed|9
+|No Armor|Speed|10
+|Shopping|Charisma|11
+|Smooth Talk|Charisma|12
+|skillHORSERIDING 13
+|skillLIGHTARMOR 14
+|skillSTEALTH 15
+|skillACROBATICS 16
+|skillTINKERING 17
+|skillMEDICAL 18
+|skillAWARENESS 19
+|skillSPELLRESIST 20
+|skillGRIT 21
+|skillHEAVYARMOR 22
+|skillSINGLEHANDING 23
+|skillTWOHANDING 24
+|skillDUALWIELD 25
+|skillLOCKPICKING 26
 # Abilities
-#macro ABILITYID_BASICATTACK 0
-#macro ABILITYID_CANTGO 1
-#macro ABILITYID_FANHAMMER 2
-#macro ABILITYID_STEADY 3
-#macro ABILITYID_BREATHE 4
-#macro ABILITYID_OVERTIME 5
-#macro ABILITYID_RETRIBUTION 6
-#macro ABILITYID_STITCH 7
-#macro ABILITYID_BACKSWING 8
-#macro ABILITYID_STANDTALL 9
-#macro ABILITYID_PINNINGSHOT 10
-#macro ABILITYID_EAGLEEYE 11
-#macro ABILITYID_BRACE 12
+|ABILITYID_BASICATTACK 0
+|ABILITYID_CANTGO 1
+|ABILITYID_FANHAMMER 2
+|ABILITYID_STEADY 3
+|ABILITYID_BREATHE 4
+|ABILITYID_OVERTIME 5
+|ABILITYID_RETRIBUTION 6
+|ABILITYID_STITCH 7
+|ABILITYID_BACKSWING 8
+|ABILITYID_STANDTALL 9
+|ABILITYID_PINNINGSHOT 10
+|ABILITYID_EAGLEEYE 11
+|ABILITYID_BRACE 12
