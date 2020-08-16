@@ -1,7 +1,7 @@
 # Person Alteration
-## setStat(personid,statconstant,amount)
+## setStat(personid,[statconstant](https://github.com/realDragon11/Project-W/wiki/Constants#stats),amount)
 Set the given person's stat to an amount.
-## modStat(personid,statconstant,amount)
+## modStat(personid,[statconstant](https://github.com/realDragon11/Project-W/wiki/Constants#stats),amount)
 Adds the given person's stat by the amount.
 ## addAbility(personid,abilityid)
 Add the given ability to a person.
@@ -10,11 +10,11 @@ WARNING: Can add duplicates.
 Removes the given ability from a person.
 ## heal(personid,percent)
 Heals percent/100.0% hp to the person.
-## getStat(personid,statconstant)
+## getStat(personid,[statconstant](https://github.com/realDragon11/Project-W/wiki/Constants#stats))
 Gets the person's base stat.
 ## getHp(personid)
 Gets the person's hp as a percent (from 0 to 100).
-## getSkill(personid,skillconstant)
+## getSkill(personid,[skillconstant](https://github.com/realDragon11/Project-W/wiki/Constants#skills))
 Gets the person's base skill.
 # Party Management
 ## getPlayerID(slot)
