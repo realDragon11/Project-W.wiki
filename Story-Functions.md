@@ -14,3 +14,12 @@ Add a person to the foe group.
 Clear the foe group.
 ## doCombat()
 Start a combat. Setup with other functions- this function should be called after setup to start it.
+## makePerson(string type)
+| type |
+| --- |
+| blank |
+|sheriff|
+|wolf|
+|railer|
+|nativebow|
+|nativerifle|
