@@ -23,3 +23,17 @@ Start a combat. Setup with other functions- this function should be called after
 |railer|
 |nativebow|
 |nativerifle|
+## savePersonJSON(personid,filename)
+Saves a person (from it's personid) to a file (file will be under the current story's directory, and have it's file extension set as .json).
+
+Said file will be human readable and editable.
+## loadPersonCopyJSON(filename)
+Loads a copy of a person (with a new personid) from a file (file will be under the current story's directory, and have it's file extension read as .json). Then returns the new person's id.
+## savePersonBIN(personid,filename)
+Saves a person (from it's personid) to a file (file will be under the current story's directory, and have it's file extension set as .wper).
+
+Said file will NOT be human readable and editable. This is much faster than the corresponding JSON function.
+## loadPersonCopyBIN(filename)
+Loads a copy of a person (with a new personid) from a file (file will be under the current story's directory, and have it's file extension read as .json). Then returns the new person's id.
+
+This is much faster than the corresponding JSON function.
