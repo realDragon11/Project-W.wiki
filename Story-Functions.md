@@ -14,6 +14,8 @@ Heals percent/100.0% hp to the person.
 Gets the person's base stat.
 ## getHp(personid)
 Gets the person's hp as a percent (from 0 to 100).
+## getSkill(personid,skillconstant)
+Gets the person's base skill.
 # Party Management
 ## getPlayerID(slot)
 Returns the personid of the player in the playergroup slot.
