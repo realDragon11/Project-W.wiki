@@ -45,14 +45,23 @@
 |---|---|---|
 |"Attack"|Basic Attack|0
 |Can't Go|Used internally in between turns.|1
-|"Fan the Hammer|Shoot up to 6 times.|2
+|"Fan the Hammer"|Shoot up to 6 times.|2
 |"Steady"|Recover extra stabilization.|3
 |"Breathe"|Recover extra stamina.|4
 |"Overtime"|Target gains a bonus action.|5
 |"Retribution"|Consumes tension for 3x basic attack damage|6
-|Stitch|Fake healing.|7
+|"Stitch"|Fake healing.|7
 |"Backswing"|Basic press attack.|8
 |"Stand Tall|Converts tension to fake hp.|9
 |"Pinning Shot"|Deals a little damage and disables opponent.|10
 |"Eagle Eye"|Gain focus.|11
 |"Brace"|Protects from damage and stabilization penalties.|12
+# Weapons
+|Name|ID|
+|---|---|
+|Rusty Revolver|0
+|Wolf Claw|1
+|Wolf Maw|2
+|Rail Hammer|3
+|Bow|4
+|Rifle|5
