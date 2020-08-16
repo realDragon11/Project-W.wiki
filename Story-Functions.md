@@ -17,7 +17,6 @@ Start a combat. Setup with other functions- this function should be called after
 ## makePerson(string type)
 | type |
 | --- |
-| blank |
 |sheriff|
 |wolf|
 |railer|
@@ -42,3 +41,5 @@ Add the given ability to a person.
 WARNING: Can add duplicates.
 ## removeAbility(personid,abilityid)
 Removes the given ability from a person.
+## heal(personid,percent)
+Heals percent/100.0% hp to the person.
