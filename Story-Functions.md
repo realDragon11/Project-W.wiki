@@ -59,7 +59,7 @@ Start a combat. Setup with other functions- this function should be called after
 |railer|
 |nativebow|
 |nativerifle|
-### savePersonJSON(personid,filename,saveastemplate)
+### savePersonJSON(personid,filename,boolean saveastemplate)
 Saves a person (from it's personid) to a file (file will be under the current story's directory, and have it's file extension set as .json).
 
 `saveastemplate` dictates whether or not it should be a template save (for loading copies) or a real save (for saves).
@@ -67,13 +67,13 @@ Saves a person (from it's personid) to a file (file will be under the current st
 Said file will be human readable and editable.
 ### loadPersonCopyJSON(filename)
 Loads a copy of a person (with a new personid) from a file (file will be under the current story's directory, and have it's file extension read as .json). Then returns the new person's id.
-### savePersonBIN(personid,filename,saveastemplate)
+### savePersonBIN(personid,filename,boolean saveastemplate)
 Saves a person (from it's personid) to a file (file will be under the current story's directory, and have it's file extension set as .wper).
+
+`saveastemplate` dictates whether or not it should be a template save (for loading copies) or a real save (for saves).
 
 Said file will NOT be human readable and editable. This is much faster than the corresponding JSON function.
 ### loadPersonCopyBIN(filename)
 Loads a copy of a person (with a new personid) from a file (file will be under the current story's directory, and have it's file extension read as .wper). Then returns the new person's id.
-
-`saveastemplate` dictates whether or not it should be a template save (for loading copies) or a real save (for saves).
 
 This is much faster than the corresponding JSON function.
