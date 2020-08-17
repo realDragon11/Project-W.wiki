@@ -27,6 +27,7 @@ Removes the given ability from a person.
 Heals percent/100.0% hp to the person.
 ### getHp(personid)
 Gets the person's hp as a percent (from 0 to 100).
+### refreshPerson(personid)
 ## Gimmicks
 ### setCanFocus(personid,boolean)
 Sets whether or not the person has a focus pool.
