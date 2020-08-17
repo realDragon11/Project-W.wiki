@@ -36,10 +36,10 @@ Sets whether or not the person has a tension pool.
 ### setBarkFile(personid,filename)
 Set the person's bark file to filename, file will be under the current story's directory, and have it's file extension read as '.yarn'.
 ## Items
-### findFirstWeapon(personid,weaponid)
-Returns the itemid of the first weapon of type weaponid, or 0 if none is found.
-### findNextWeapon(personid,weaponid,weapon)
-Returns the itemid of the next weapon of type weaponid, or 0 if none is found.
+### findFirstWeapon(personid,[weaponconstant](https://github.com/realDragon11/Project-W/wiki/Constants#weapons))
+Returns the itemid of the first weapon of type weaponconstant, or 0 if none is found.
+### findNextWeapon(personid,[weaponconstant](https://github.com/realDragon11/Project-W/wiki/Constants#weapons),weapon{itemid})
+Returns the itemid of the next weapon of type weaponconstant, or 0 if none is found.
 ### equipWeapon(personid,itemid,slot)
 |parameter|input|
 |---|---|
