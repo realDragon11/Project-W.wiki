@@ -66,6 +66,8 @@ Returns the personid of the player in the playergroup slot.
 Returns how many player characters there are in the party.
 ### addPlayer(personid)
 Add a person to the player group.
+### removePlayer(personid)
+Removes a person from the player group.
 ## Foes
 ### addFoe(personid)
 Add a person to the foe group.
