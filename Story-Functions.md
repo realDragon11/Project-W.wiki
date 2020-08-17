@@ -66,6 +66,7 @@ Clear the foe group.
 # Combat
 ### doCombat()
 Start a combat. Setup with other functions- this function should be called after setup to start it.
+# Person Making, Saving, and Loading
 ### makePerson(string type)
 | type |
 | --- |
