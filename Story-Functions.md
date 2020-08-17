@@ -35,6 +35,11 @@ Sets whether or not the person has a tension pool.
 ## Barks
 ### setBarkFile(personid,filename)
 Set the person's bark file to filename, file will be under the current story's directory, and have it's file extension read as '.yarn'.
+## Items
+### findFirstWeapon(personid,weaponid)
+Returns the itemid of the first weapon of type weaponid, or 0 if none is found.
+### findNextWeapon(personid,weaponid,weapon)
+Returns the itemid of the next weapon of type weaponid, or 0 if none is found.
 # Party Management
 ## Players
 ### getPlayerID(slot)
