@@ -58,6 +58,8 @@ Skills range from 1 to 100 (and are boosted by their corresponding stat, up to 2
 |"Pinning Shot"|Deals a little damage and disables opponent.|10
 |"Eagle Eye"|Gain focus.|11
 |"Brace"|Protects from damage and stabilization penalties.|12
+|"Steady Shot"|Single weapon focus for no stability loss.|13
+|"Two by Two"|Shoot twice with each gun.|14
 # Weapons
 |Name|ID|
 |---|---|
