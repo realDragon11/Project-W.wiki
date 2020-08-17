@@ -46,6 +46,10 @@ Returns the itemid of the next weapon of type weaponconstant, or 0 if none is fo
 |personid|The id of the person to equip|
 |itemid|The id of the weapon to equip, or 0 to unequip.|
 |slot|1 or 2 (which hand)|
+
+Note: While the game won't stop you, you should only equip items that are already in the person's inventory.
+### addItem(personid,itemid)
+### removeItem(personid,itemid)
 # Party Management
 ## Players
 ### getPlayerID(slot)
