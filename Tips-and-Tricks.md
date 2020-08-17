@@ -1,7 +1,8 @@
 # Loops and Control
 ## While Loops
 Create a new node:
-`title: WhileLoop
+```
+title: WhileLoop
 tags: 
 ---
 <<if $condition>>
@@ -9,9 +10,11 @@ tags:
 [[WhileLoop]]
 <<endif>>
 [[BackToWhereYouWere]]
-===`
+===
+```
 As an example, perhaps you wanted to remove all the players past the first slot:
-`title: WhileLoop
+```
+title: WhileLoop
 tags: 
 ---
 <<if getPlayerSize() > 1>>
@@ -19,4 +22,5 @@ tags:
 [[WhileLoop]]
 <<endif>>
 [[ContinueNode]]
-===`
+===
+```
