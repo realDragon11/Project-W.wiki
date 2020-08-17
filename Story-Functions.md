@@ -28,6 +28,7 @@ Heals percent/100.0% hp to the person.
 ### getHp(personid)
 Gets the person's hp as a percent (from 0 to 100).
 ### refreshPerson(personid)
+### sleepPerson(personid)
 ## Gimmicks
 ### setCanFocus(personid,boolean)
 Sets whether or not the person has a focus pool.
@@ -64,6 +65,7 @@ Add a person to the player group.
 Add a person to the foe group.
 ### clearFoes()
 Clear the foe group.
+### sleepParty()
 # Combat
 ### doCombat()
 Start a combat. Setup with other functions- this function should be called after setup to start it.
