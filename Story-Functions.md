@@ -25,9 +25,9 @@ Gets the person's effective skill.
 ## Abilities
 ### addAbility(personid,abilityid)
 Add the given ability to a person.
-WARNING: Can add duplicates.
 ### removeAbility(personid,abilityid)
 Removes the given ability from a person.
+### hasAbility(personid,abilityid)
 ## Attributes
 ### heal(personid,percent)
 Heals percent/100.0% hp to the person.
