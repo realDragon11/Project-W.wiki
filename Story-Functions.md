@@ -40,6 +40,12 @@ Set the person's bark file to filename, file will be under the current story's d
 Returns the itemid of the first weapon of type weaponid, or 0 if none is found.
 ### findNextWeapon(personid,weaponid,weapon)
 Returns the itemid of the next weapon of type weaponid, or 0 if none is found.
+### equipWeapon(personid,itemid,slot)
+|parameter|input|
+|---|---|
+|personid|The id of the person to equip|
+|itemid|The id of the weapon to equip, or 0 to unequip.|
+|slot|1 or 2 (which hand)|
 # Party Management
 ## Players
 ### getPlayerID(slot)
