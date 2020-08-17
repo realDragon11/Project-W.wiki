@@ -16,6 +16,12 @@ Adds the given person's stat by the amount.
 Gets the person's base skill.
 ### setSkill(personid,[skillconstant](https://github.com/realDragon11/Project-W/wiki/Constants#skills),amount)
 Sets the person's base skill.
+### modSkill(personid,[skillconstant](https://github.com/realDragon11/Project-W/wiki/Constants#skills),amount)
+Adds the given person's skill by the amount.
+### getStatEff(personid,[statconstant](https://github.com/realDragon11/Project-W/wiki/Constants#stats))
+Gets the person's effective stat.
+### getSkillEff(personid,[skillconstant](https://github.com/realDragon11/Project-W/wiki/Constants#skills))
+Gets the person's effective skill.
 ## Abilities
 ### addAbility(personid,abilityid)
 Add the given ability to a person.
