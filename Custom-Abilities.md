@@ -2,11 +2,17 @@
 You need the following nodes:
 
 `Define` - Define the base attributes of the ability.
+
 `Description` - Have the content text be the ability's description.
+
 `CanUse` - Have the content text be `true` or `false`.
+
 `Fitness` - Have the content text be a real number of how likely they should be to use the ability.
+
 `EffectStart` - Called once when the ability is used.
+
 `EffectTarget` - Called once per targeted unit.
+
 `EffectEnd` - Called once after all units have been targeted.
 # Loading
 ### loadAbilityFile(string filename)
