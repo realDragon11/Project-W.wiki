@@ -68,12 +68,13 @@ Returns how many player characters there are in the party.
 Add a person to the player group.
 ### removePlayer(personid)
 Removes a person from the player group.
+### sleepParty()
+### clearParty()
 ## Foes
 ### addFoe(personid)
 Add a person to the foe group.
 ### clearFoes()
 Clear the foe group.
-### sleepParty()
 # Combat
 ### doCombat()
 Start a combat. Setup with other functions- this function should be called after setup to start it.
