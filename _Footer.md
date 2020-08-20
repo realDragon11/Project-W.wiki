@@ -1,0 +1,1 @@
+[Main Page](https://github.com/realDragon11/Project-W/wiki) - [Need Help?](https://discord.gg/BWpRKB6)
