@@ -30,3 +30,9 @@ NOTE: use a unique negative number as the abilityid
 ### getStamina(int personid)
 Gets the raw stamina of the person.
 ### canAttack(int personid)
+## Using
+### getBasicAttackDamage(int personid)
+### getWeapon1(int personid)
+Returns the itemid of the weapon in hand one.
+### getWeapon2(int personid)
+Returns the itemid of the weapon in hand two.
