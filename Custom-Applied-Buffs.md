@@ -5,7 +5,7 @@ You need the following nodes:
 
 `Description` - Have the content text be the buffs's description.
 
-`Effect` - Called once after all units have been targeted.
+`Effect` - Called whenever stats and buffs need to be recalculated.
 # Loading
 ### aBuffLoadFile(string filename)
 Loads a yarn buff file. The file will be under the current story's directory, and have it's file extension read as '.yarn'.
@@ -16,3 +16,7 @@ Loads a yarn buff file. The file will be under the current story's directory, an
 ### setAApplyTime(int num)
 `-` apply times are applied sooner, `+` apply times are applied later.
 ### setAClearType(int clearconstant)
+## Application
+### setABuffTime(int buffid, int turns)
+### addABuffAmount(int buffid,any amount)
+### applyABuff(int buffid,int personid applier, int personid target)
