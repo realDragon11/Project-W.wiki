@@ -20,4 +20,9 @@ Loads a yarn ability file. The file will be under the current story's directory,
 
 You should call this in PreLoad.yarn for any abilities your story uses.
 # Ability Creation
-# Defining
+## Defining
+###setALongID(real abilityid)
+NOTE: use a unique negative number as the abilityid
+###setAName(string name)
+###setATargetType(int targettype)
+###setAType(int abilitytype)
