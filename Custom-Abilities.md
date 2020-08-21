@@ -39,3 +39,5 @@ Returns the itemid of the weapon in hand two.
 ### doesHit(int attacker personid,int defender personid,real accuracy)
 ### doesHit(int defender personid,int attacker personid,real damage)
 ### getWeaponBaseDamage(int personid,int weaponid)
+### drainStamina(int personid,real amount)
+### sufferStablity(int personid,real amount)
