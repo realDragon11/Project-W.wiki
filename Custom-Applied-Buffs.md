@@ -20,3 +20,5 @@ Loads a yarn buff file. The file will be under the current story's directory, an
 ### setABuffTime(int buffid, int turns)
 ### addABuffAmount(int buffid,any amount)
 ### applyABuff(int buffid,int personid applier, int personid target)
+## Effect
+### modStatBoost(int personid,int statconstant,real amount)
