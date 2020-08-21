@@ -36,3 +36,6 @@ Gets the raw stamina of the person.
 Returns the itemid of the weapon in hand one.
 ### getWeapon2(int personid)
 Returns the itemid of the weapon in hand two.
+### doesHit(int attacker personid,int defender personid,real accuracy)
+### doesHit(int defender personid,int attacker personid,real damage)
+### getWeaponBaseDamage(int personid,int weaponid)
