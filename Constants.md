@@ -76,6 +76,7 @@ Skills range from 1 to 100 (and are boosted by their corresponding stat, up to 2
 |End of applier's turn|0
 |Start of applier's turn|1
 ## Buff Clearing
+|Clear Type|Constant|
 |---|---|
 |Buff|0
 |Debuff|1
