@@ -23,3 +23,8 @@ Loads a yarn buff file. The file will be under the current story's directory, an
 ## Effect
 ### modStatBoost(int personid,int statconstant,real amount)
 ### getABuffAmount(int buffid,int amountnumber)
+## multDamMult(int personid, real amount)
+## multTakeMult(int personid, real amount)
+## multDodgeMult(int personid, real amount)
+## multAimMult(int personid, real amount)
+## multStableMult(int personid, real amount)
