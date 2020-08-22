@@ -69,3 +69,15 @@ Skills range from 1 to 100 (and are boosted by their corresponding stat, up to 2
 |Rail Hammer|3
 |Bow|4
 |Rifle|5
+# Buffs
+## Buff End
+|End Type|Constant|
+|---|---|
+|End of applier's turn|0
+|Start of applier's turn|1
+## Buff Clearing
+|---|---|
+|Buff|0
+|Debuff|1
+|Purge|2
+|None|3
